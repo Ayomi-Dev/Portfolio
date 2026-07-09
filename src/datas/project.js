@@ -6,9 +6,32 @@ const chakra = "./assets/tools/chakra.jpeg";
 const tailwind = "./assets/tools/tailwind.png";
 const mongoose = "./assets/tools/mongoose.jpeg";
 const prisma = "./assets/tools/prisma.png";
+const css = "./assets/tools/css.jpeg";
+const js = "./assets/tools/js.png";
+const html = "./assets/tools/html.jpeg";
+const ts = "./assets/tools/ts.jpeg";
 const projects = [
     {
         id: 1,
+        title: "School Management System(In Active Development)",
+        image: "./assets/projects/student.png",
+        desc: `A modern, full-stack School Management System designed to streamline academic 
+                administration for primary and secondary schools. The platform provides role-based 
+                dashboards for administrators, teachers, students, parents, and bursars, enabling 
+                each user to access the tools and information relevant to their responsibilities.
+                `,
+        link: "https://github.com/Ayomi-Dev/School-Management-system",
+        tools: [
+            {name: "ReactJs", logo: react},
+            {name: "NextJs", logo: nextjs},
+            {name: "TypeScript", logo: ts},
+            {name: "MongoDB", logo: mongoose},
+            {name: "Prisma", logo: prisma},
+            {name: "TailwindCSS", logo: tailwind} 
+        ]
+    },
+    {
+        id: 2,
         title: "Reward System",
         image: "./assets/projects/flowva.png",
         desc: `A flowva recreated full-stack rewards system using React and 
@@ -25,7 +48,7 @@ const projects = [
         ]
     },
     {
-        id: 2,
+        id: 3,
         title: "Bookmark Manager",
         image: "./assets/projects/bookmark.png",
         desc: `
@@ -38,12 +61,13 @@ const projects = [
         tools: [
             {name: "NextJS", logo: nextjs},
             {name: "ReactJs", logo: react},
+            {name: "TypeScript", logo: ts},
             {name: "Chakra-UI", logo: chakra},
             {name: "Prisma", logo: prisma}
         ]
     },
     {
-        id: 3,
+        id: 4,
         title: "Ecommerce Platform",
         image: "./assets/projects/istore.png",
         desc: `
@@ -56,13 +80,14 @@ const projects = [
         link: "https://i-store-xi-lime.vercel.app/",
         tools: [
             {name: "ReactJS", logo: react},
+            {name: "TypeScript", logo: ts},
             {name: "ExpressJS", logo: express},
             {name: "TailwindCSS", logo: tailwind},
             {name: "Mongoose", logo: mongoose}
         ]
     },
     {
-        id: 4,
+        id: 5,
         title: "Task UI Dashboard",
         image: "./assets/projects/taskui.png",
         desc: `
@@ -75,11 +100,12 @@ const projects = [
         tools: [
             {name: "NextJS", logo: nextjs},
             {name: "ReactJS", logo: react},
+            {name: "TypeScript", logo: ts},
             {name: "Chakra", logo: chakra}
         ]
     },
     {
-        id: 5,
+        id: 6,
         title: "Mind App",
         image: "./assets/projects/mindapp.png",
         desc: `
@@ -91,6 +117,36 @@ const projects = [
         link: "https://mind-app-nine.vercel.app/",
         tools: [
             {name: "ReactJS", logo: react},
+            {name: "TypeScript", logo: ts},
+            {name: "TailwindCSS", logo: tailwind}
+        ]
+    },
+    {
+        id: 6,
+        title: "Image Editor",
+        image: "./assets/projects/editor.png",
+        desc: `
+            A web application that allows users to edit images with different filter options and downloading it in one click.
+        `,
+        link: "https://ayo-editor.netlify.app/",
+        tools: [
+            {name: "HTML", logo: html},
+            {name: "JavaScript", logo: js},
+            {name: "CSS", logo: css}
+        ]
+    },
+    
+    {
+        id: 7,
+        title: "Real Estate App",
+        image: "./assets/projects/estate.png",
+        desc: `
+            A web application that allows users to browse and search for real estate listings with different filter options.
+        `,
+        link: "https://my-realestate-app.netlify.app/",
+        tools: [
+            {name: "ReactJs", logo: react},
+            {name: "TypeScript", logo: ts},
             {name: "TailwindCSS", logo: tailwind}
         ]
     },
