@@ -163,7 +163,7 @@ document.querySelector(".project-content").innerHTML = projects.map((project) =>
             <div class="project-layer-wrapper">
                 <div class="project-layer">
                     <h2>${project.title}</h2>
-                    <p>${project.desc}</p>
+                    <p>${project.desc.slice(0, 300)}...</p>
                     <div class="tools">
                         <h3>Stack</h3>  
                         <div class="tool-img">
